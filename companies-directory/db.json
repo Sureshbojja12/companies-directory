@@ -1,0 +1,16 @@
+{
+  "companies": [
+    {"id":1,"name":"Apex Solutions","location":"Bengaluru, India","industry":"Software","employees":120,"founded":2015},
+    {"id":2,"name":"GreenFields Agro","location":"Pune, India","industry":"Agriculture","employees":45,"founded":2010},
+    {"id":3,"name":"Skyline Finance","location":"Mumbai, India","industry":"Finance","employees":300,"founded":2005},
+    {"id":4,"name":"NeuroTech Labs","location":"Hyderabad, India","industry":"Biotech","employees":90,"founded":2018},
+    {"id":5,"name":"Urban Wheels","location":"Delhi, India","industry":"Automotive","employees":220,"founded":2000},
+    {"id":6,"name":"Oceanic Exports","location":"Kochi, India","industry":"Logistics","employees":60,"founded":2012},
+    {"id":7,"name":"PixelCraft Studios","location":"Chennai, India","industry":"Design","employees":30,"founded":2019},
+    {"id":8,"name":"Solaris Energy","location":"Jaipur, India","industry":"Energy","employees":150,"founded":2013},
+    {"id":9,"name":"EduTrack","location":"Bengaluru, India","industry":"EdTech","employees":80,"founded":2016},
+    {"id":10,"name":"MediCore","location":"Kolkata, India","industry":"Healthcare","employees":250,"founded":1998},
+    {"id":11,"name":"AeroLink","location":"Bengaluru, India","industry":"Aerospace","employees":400,"founded":1995},
+    {"id":12,"name":"FreshBite","location":"Pune, India","industry":"Food","employees":55,"founded":2020}
+  ]
+}
